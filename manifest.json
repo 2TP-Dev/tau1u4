@@ -1,0 +1,26 @@
+{
+  "id": "tacb1-life-u14-songngu-v3",
+  "name": "Tiếng Anh CB1 — Song Ngữ U1–U4",
+  "short_name": "TA CB1 U1-4",
+  "description": "Web game ôn thi Tiếng Anh CB1 chuẩn cấu trúc 5 phần (Unit 1–4), có giải thích chi tiết, dịch tiếng Việt đầy đủ, MP3 gốc của thầy & 2 giọng AI Nam/Nữ.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#1E1B4B",
+  "theme_color": "#1E1B4B",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
